@@ -1,0 +1,7 @@
+C:\Users\Айрат\source\repos\Tree23\Tree23\bin\Debug\Tree23.exe.config
+C:\Users\Айрат\source\repos\Tree23\Tree23\bin\Debug\Tree23.exe
+C:\Users\Айрат\source\repos\Tree23\Tree23\bin\Debug\Tree23.pdb
+C:\Users\Айрат\source\repos\Tree23\Tree23\obj\Debug\Tree23.csproj.AssemblyReference.cache
+C:\Users\Айрат\source\repos\Tree23\Tree23\obj\Debug\Tree23.csproj.CoreCompileInputs.cache
+C:\Users\Айрат\source\repos\Tree23\Tree23\obj\Debug\Tree23.exe
+C:\Users\Айрат\source\repos\Tree23\Tree23\obj\Debug\Tree23.pdb
